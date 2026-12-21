@@ -1,0 +1,9 @@
+{
+  "name": "TripMate AI",
+  "description": "AI-powered travel companion from dream savings to lifelong memories, featuring interactive itinerary planning, dynamic savings visualizers, secure document storage, automated packing checkers, and shared journey memoirs.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
